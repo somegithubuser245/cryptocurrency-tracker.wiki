@@ -136,13 +136,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Test-Page.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Test-Page"
+              "title": "Outline"
             }
           }
         ]
@@ -163,5 +162,12 @@
     }
   },
   "active": "62a987ccefbc4f5a",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "research/2025-07-20_00-44 Technical Solutions for Managing Partial Fill Kill Scenarios.md",
+    "research/Unconfirmed 778136.crdownload",
+    "research",
+    "status",
+    "feature",
+    "Test-Page.md"
+  ]
 }
