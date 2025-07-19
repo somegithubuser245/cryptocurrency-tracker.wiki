@@ -136,12 +136,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Test-Page.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Test-Page"
             }
           }
         ]
@@ -161,6 +162,6 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "981ca68babd199ea",
+  "active": "62a987ccefbc4f5a",
   "lastOpenFiles": []
 }
